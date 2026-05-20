@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "335092483451",
+    "project_id": "smart-campus-faf68",
+    "storage_bucket": "smart-campus-faf68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335092483451:android:35d9f68fe7726343c3a9de",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsy3QiXXqb78uRq7lNINLrExGMk_JGKoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335092483451:android:3be8dd93e43b3a90c3a9de",
+        "android_client_info": {
+          "package_name": "com.gndu.smartcampus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsy3QiXXqb78uRq7lNINLrExGMk_JGKoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,8 @@
+/backend/
+/database/
+/xampp/
+*.sql
+*.zip
+*.rar
+build/
+.dart_tool/
