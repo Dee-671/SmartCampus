@@ -104,6 +104,7 @@ class _CreateAnnouncementScreenState extends State<CreateAnnouncementScreen> {
                   _buildLabel("Category"),
                   DropdownButtonFormField<String>(
                     value: _type,
+                    isExpanded: true,
                     items: _types.map((t) => DropdownMenuItem(value: t, child: Text(t))).toList(),
                     onChanged: (v) => setState(() => _type = v!),
                     decoration: _inputDecoration(""),
@@ -113,6 +114,7 @@ class _CreateAnnouncementScreenState extends State<CreateAnnouncementScreen> {
                   _buildLabel("Priority"),
                   DropdownButtonFormField<String>(
                     value: _priority,
+                    isExpanded: true,
                     items: _priorities.map((p) => DropdownMenuItem(value: p, child: Text(p))).toList(),
                     onChanged: (v) => setState(() => _priority = v!),
                     decoration: _inputDecoration(""),
@@ -244,6 +246,7 @@ class _CreateAnnouncementScreenState extends State<CreateAnnouncementScreen> {
                   _buildLabel("Target Semester"),
                   DropdownButtonFormField<int?>(
                     value: _selectedSemester,
+                    isExpanded: true,
                     items: [
                       const DropdownMenuItem(value: null, child: Text("All Semesters (Global)")),
                       ...[1, 2, 3, 4, 5, 6, 7, 8].map((s) => DropdownMenuItem(value: s, child: Text("Semester $s"))),
